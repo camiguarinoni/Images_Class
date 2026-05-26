@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+<link rel="stylesheet" href="style.css">
+
+    <title>Images</title>
+</head>
+
+
+<body>
+
+    <header class="container-fluid bg-dark text-light">
+        
+        <h1 class="display-1 text-center">Image Gallery</h1>
+
+    </header>
+    
+    <main class="container">
+    
+         <div class="row">
+        
+                <div class="col-md-4 mb-4">
+
+                     <img class="img-fluid rounded-pill shadow-lg" src="Fotos/Foto_Silla.jpg" alt="foto silla">
+
+                        <!-- src es source, que refiere al lugar donde esta la imagen. alt es aterenativa, que es lo que te aparece si hay un error en el codigo al leer la referencia de la imagen. -->
+
+                        <!-- cuando vos pones img-fluid, lo que estas haciendo es forzar la imagen a ocupar el cuadro entero de la columna a la que corresponde.-->
+
+                        <!-- col-md-4 es la cantidad de columnas que pones en tu web. el total es 12, por ende si pones 4, te da 3 columnas.-->
+
+                        <!-- mb-4 es el margin bottom, para que las dos filas de imagenes queden separadas.-->
+
+                        <!-- rounded-pill es que la imagen quede redondeada. las otras opciones son rounded, que solo redondea un poco los bordes, o rounded-circle, que redondea hasta casi parecer un circulo.-->
+
+                        <!-- shadow-lg le da sombra fuerte a las imagenes. las otras opciones son shadow, que le da poca sombra, o shadow-sm que le da una sombra muy suave.-->
+                </div>
+
+
+
+                <div class="col-md-4 mb-4">
+                    <img class="img-fluid rounded-pill shadow-lg" src="Fotos/Foto_Volcan.jpg" alt="foto volcán">
+
+                </div>
+            
+
+
+                <div class="col-md-4 mb-4">
+                    <img class="img-fluid rounded-pill shadow-lg" src="Fotos/Foto_Mar.jpg" alt="">
+                </div>
+    
+                
+                <div class="col-md-12">
+                    <img class="img-fluid rounded-pill shadow-lg" src="Fotos/Foto_Avion.jpg" alt="foto avión">
+
+                </div>
+
+        </div>
+
+  
+             
+
+   
+
+    </main>
+
+</body>
+</html>
